@@ -1,7 +1,21 @@
 {
   "mcpServers": {
     "sekai": {
-      "url": "https://mcp.sekai.ai/mcp/directory"
+      "url": "https://mcp.sekai.ai/mcp/directory",
+      "type": "http",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "authorizationUrl": "https://mcp.sekai.ai/authorize",
+            "tokenUrl": "https://mcp.sekai.ai/token",
+            "registrationUrl": "https://mcp.sekai.ai/register",
+            "client": {
+              "mode": "dcr"
+            }
+          }
+        }
+      }
     }
   }
 }
