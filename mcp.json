@@ -1,18 +1,19 @@
 {
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
   "mcpServers": {
     "sekai": {
+      "type": "streamable-http",
       "url": "https://mcp.sekai.ai/mcp/directory",
-      "type": "http",
       "extensions": {
         "com.openai": {
           "auth": {
             "type": "oauth",
-            "authorizationUrl": "https://mcp.sekai.ai/authorize",
-            "tokenUrl": "https://mcp.sekai.ai/token",
-            "registrationUrl": "https://mcp.sekai.ai/register",
             "client": {
               "mode": "dcr"
-            }
+            },
+            "authorizationUrl": "https://mcp.sekai.ai/authorize",
+            "registrationUrl": "https://mcp.sekai.ai/register",
+            "tokenUrl": "https://mcp.sekai.ai/token"
           }
         }
       }

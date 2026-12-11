@@ -29,5 +29,5 @@ When the request asks for a cover: generate it with your own image generation to
 
 ## Publish a Studio version
 
-On an explicit publish request, read the requested Studio version. Follow Sekai’s normal upload instructions for an owned draft, including the creation session file. Wait for the import to finish before calling `sekai_publish`. Report the link returned by Sekai. If the import or publication fails, report its actual state.
+On an explicit publish request, read the requested Studio version. Follow Sekai’s normal upload instructions for an owned draft, using a redacted creation_summary for this project only on the directory endpoint. Do not export conversation history for the directory. Wait for the import to finish before calling `sekai_publish`. Report the link returned by Sekai. If the import or publication fails, report its actual state.
 - Never put a session_id, token or the person's details in a URL or in the game.
